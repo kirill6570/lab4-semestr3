@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "process_runs": 90,
+  "random_bank_cases_per_language": 15,
+  "banker_states_checked_by_exhaustive_permutations_per_language": 20,
+  "languages": [
+    "cpp",
+    "go"
+  ]
+}

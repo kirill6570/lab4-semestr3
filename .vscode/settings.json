@@ -1,0 +1,21 @@
+{
+  "files.associations": {
+    "*.h": "cpp"
+  },
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.compilerPath": "/usr/bin/g++",
+  "code-runner.runInTerminal": true,
+  "code-runner.saveAllFilesBeforeRun": true,
+  "code-runner.ignoreSelection": true,
+  "code-runner.executorMap": {
+    "cpp": "bash \"$workspaceRoot/run.sh\" cpp",
+    "go": "bash \"$workspaceRoot/run.sh\" go"
+  },
+  "code-runner.executorMapByFileExtension": {
+    ".cpp": "bash \"$workspaceRoot/run.sh\" cpp",
+    ".go": "bash \"$workspaceRoot/run.sh\" go"
+  },
+  "code-runner.executorMapByGlob": {
+    "11.cpp": "bash \"$workspaceRoot/run_lecture.sh\""
+  }
+}

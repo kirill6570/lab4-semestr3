@@ -1,0 +1,147 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Собрать C++",
+      "type": "process",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-pthread",
+        "main.cpp",
+        "RaceCondition.cpp",
+        "BankVariant10.cpp",
+        "BankersAlgorithm.cpp",
+        "-o",
+        "bin/lab4_cpp"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Запустить C++",
+      "type": "process",
+      "command": "${workspaceFolder}/bin/lab4_cpp",
+      "dependsOn": "Собрать C++",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Пример C++",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "run_example.sh",
+        "cpp",
+        "${input:example}"
+      ],
+      "dependsOn": "Собрать C++",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Собрать Go",
+      "type": "process",
+      "command": "go",
+      "args": [
+        "build",
+        "-o",
+        "../bin/lab4_go",
+        "."
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/go"
+      },
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "Запустить Go",
+      "type": "process",
+      "command": "${workspaceFolder}/bin/lab4_go",
+      "dependsOn": "Собрать Go",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Пример Go",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "run_example.sh",
+        "go",
+        "${input:example}"
+      ],
+      "dependsOn": "Собрать Go",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Проверить Go с детектором гонок",
+      "type": "process",
+      "command": "go",
+      "args": [
+        "test",
+        "-race",
+        "./..."
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/go"
+      },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "example",
+      "type": "pickString",
+      "description": "Контрольный пример",
+      "options": [
+        "race",
+        "bank",
+        "banker"
+      ],
+      "default": "bank"
+    }
+  ]
+}

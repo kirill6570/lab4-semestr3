@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(Lab4 LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(Threads REQUIRED)
+add_executable(lab4_cpp main.cpp RaceCondition.cpp BankVariant10.cpp BankersAlgorithm.cpp)
+target_link_libraries(lab4_cpp PRIVATE Threads::Threads)
+target_compile_options(lab4_cpp PRIVATE -Wall -Wextra -Wpedantic)

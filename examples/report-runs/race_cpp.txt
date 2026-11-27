@@ -1,0 +1,46 @@
+
+Задание 1. Гонка потоков и шесть способов синхронизации
+Число потоков [1..32]: Символов на поток [1..20000]: Повторов замера [1..20]: Время: миллисекунды; без генерации данных и печати.
+
+Mutex | min=0.327023 | median=0.360757 | событий=4000
+Дорожка 0 |A0)oW^W/aXq7OuxC"n@=8?"~8nF^<xGu:0Vc&ao==Ol^H>t7JLqr)tCN$[+Y...|
+Дорожка 1 |A_bzXqM>jPtU;g6QXX=&6*B&QxE@`[y+2kic<]_Y].k%#i!M:0&oR9:+rgf&...|
+Дорожка 2 |i<lr^0]m8D%c2&[~p6D6Mt\52:|q9&SH<PkmM@vqcp,C[9WWC`O_2cmGBlbw...|
+Дорожка 3 ||Q^]A^N>@;xYRJORZ{-R-WX1K%UEZi;;ae3k9sBE56b:P+/]>{1\HDFx8gsA...|
+Порядок финиша: 2 0 3 1 
+
+Semaphore | min=1.06686 | median=1.08018 | событий=4000
+Дорожка 0 |A0)oW^W/aXq7OuxC"n@=8?"~8nF^<xGu:0Vc&ao==Ol^H>t7JLqr)tCN$[+Y...|
+Дорожка 1 |A_bzXqM>jPtU;g6QXX=&6*B&QxE@`[y+2kic<]_Y].k%#i!M:0&oR9:+rgf&...|
+Дорожка 2 |i<lr^0]m8D%c2&[~p6D6Mt\52:|q9&SH<PkmM@vqcp,C[9WWC`O_2cmGBlbw...|
+Дорожка 3 ||Q^]A^N>@;xYRJORZ{-R-WX1K%UEZi;;ae3k9sBE56b:P+/]>{1\HDFx8gsA...|
+Порядок финиша: 2 3 0 1 
+
+Barrier | min=7.42273 | median=7.60389 | событий=4000
+Дорожка 0 |A0)oW^W/aXq7OuxC"n@=8?"~8nF^<xGu:0Vc&ao==Ol^H>t7JLqr)tCN$[+Y...|
+Дорожка 1 |A_bzXqM>jPtU;g6QXX=&6*B&QxE@`[y+2kic<]_Y].k%#i!M:0&oR9:+rgf&...|
+Дорожка 2 |i<lr^0]m8D%c2&[~p6D6Mt\52:|q9&SH<PkmM@vqcp,C[9WWC`O_2cmGBlbw...|
+Дорожка 3 ||Q^]A^N>@;xYRJORZ{-R-WX1K%UEZi;;ae3k9sBE56b:P+/]>{1\HDFx8gsA...|
+Порядок финиша: 0 1 2 3 
+
+SpinLock | min=0.273381 | median=0.641617 | событий=4000
+Дорожка 0 |A0)oW^W/aXq7OuxC"n@=8?"~8nF^<xGu:0Vc&ao==Ol^H>t7JLqr)tCN$[+Y...|
+Дорожка 1 |A_bzXqM>jPtU;g6QXX=&6*B&QxE@`[y+2kic<]_Y].k%#i!M:0&oR9:+rgf&...|
+Дорожка 2 |i<lr^0]m8D%c2&[~p6D6Mt\52:|q9&SH<PkmM@vqcp,C[9WWC`O_2cmGBlbw...|
+Дорожка 3 ||Q^]A^N>@;xYRJORZ{-R-WX1K%UEZi;;ae3k9sBE56b:P+/]>{1\HDFx8gsA...|
+Порядок финиша: 3 0 1 2 
+
+SpinWait | min=0.091873 | median=0.111823 | событий=4000
+Дорожка 0 |A0)oW^W/aXq7OuxC"n@=8?"~8nF^<xGu:0Vc&ao==Ol^H>t7JLqr)tCN$[+Y...|
+Дорожка 1 |A_bzXqM>jPtU;g6QXX=&6*B&QxE@`[y+2kic<]_Y].k%#i!M:0&oR9:+rgf&...|
+Дорожка 2 |i<lr^0]m8D%c2&[~p6D6Mt\52:|q9&SH<PkmM@vqcp,C[9WWC`O_2cmGBlbw...|
+Дорожка 3 ||Q^]A^N>@;xYRJORZ{-R-WX1K%UEZi;;ae3k9sBE56b:P+/]>{1\HDFx8gsA...|
+Порядок финиша: 0 3 1 2 
+
+Monitor | min=0.391605 | median=0.406932 | событий=4000
+Дорожка 0 |A0)oW^W/aXq7OuxC"n@=8?"~8nF^<xGu:0Vc&ao==Ol^H>t7JLqr)tCN$[+Y...|
+Дорожка 1 |A_bzXqM>jPtU;g6QXX=&6*B&QxE@`[y+2kic<]_Y].k%#i!M:0&oR9:+rgf&...|
+Дорожка 2 |i<lr^0]m8D%c2&[~p6D6Mt\52:|q9&SH<PkmM@vqcp,C[9WWC`O_2cmGBlbw...|
+Дорожка 3 ||Q^]A^N>@;xYRJORZ{-R-WX1K%UEZi;;ae3k9sBE56b:P+/]>{1\HDFx8gsA...|
+Порядок финиша: 0 1 3 2 
+Barrier синхронизирует этапы: его время нельзя трактовать как цену блокировки.
