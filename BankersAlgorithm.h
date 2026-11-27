@@ -1,12 +1,15 @@
 #pragma once
 #include <string>
 #include <vector>
+
+using namespace std;
+
 struct Banker {
-    std::vector<std::vector<int>> allocation, maximum;
-    std::vector<int> available;
+    vector<vector<int>> allocation, maximum;
+    vector<int> available;
     void validate() const;
-    std::vector<int> safeSequence() const;
-    std::string request(int process, const std::vector<int> &values);
+    vector<int> safeSequence() const;
+    string request(int process, const vector<int> &values);
 };
 void runBankersAlgorithm();
 bool testBanker();
