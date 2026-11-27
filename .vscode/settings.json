@@ -14,8 +14,5 @@
   "code-runner.executorMapByFileExtension": {
     ".cpp": "bash \"$workspaceRoot/run.sh\" cpp",
     ".go": "bash \"$workspaceRoot/run.sh\" go"
-  },
-  "code-runner.executorMapByGlob": {
-    "11.cpp": "bash \"$workspaceRoot/run_lecture.sh\""
   }
 }

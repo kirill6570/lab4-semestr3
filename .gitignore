@@ -5,3 +5,7 @@ build/
 __pycache__/
 *.pyc
 ~$*.docx
+
+# Отдельные учебные примеры не входят в ЛР4
+proga27/
+run_lecture.sh
