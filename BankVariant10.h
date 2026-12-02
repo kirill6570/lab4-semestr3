@@ -1,3 +1,4 @@
+// Задание 2. Вариант 10. Банковские операции.
 #pragma once
 #include <cstdint>
 #include <string>

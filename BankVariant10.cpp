@@ -1,3 +1,4 @@
+// Задание 2. Вариант 10. Сумма банковских операций.
 #include "BankVariant10.h"
 #include "Common.h"
 #include <future>
@@ -13,7 +14,7 @@ int64_t sumRange(const vector<Transaction> &data, int op, int from, int to, size
             sum += data[i].amount;
     return sum;
 }
-} // namespace
+}
 int64_t singleSearch(const vector<Transaction> &data, int op, int from, int to) {
     return sumRange(data, op, from, to, 0, data.size());
 }
