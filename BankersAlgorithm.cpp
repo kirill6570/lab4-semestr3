@@ -1,3 +1,4 @@
+// Задание 3. Вариант 1. Алгоритм банкира.
 #include "BankersAlgorithm.h"
 #include "Common.h"
 
@@ -113,7 +114,7 @@ void show(const Banker &b) {
         cout << '\n';
     }
 }
-} // namespace
+}
 void runBankersAlgorithm() {
     cout << "\nЗадание 3, вариант 1. Алгоритм банкира\n";
     Banker b;

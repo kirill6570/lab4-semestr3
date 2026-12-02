@@ -1,3 +1,4 @@
+// Задание 3. Вариант 1. Алгоритм банкира.
 #pragma once
 #include <string>
 #include <vector>
