@@ -1,0 +1,42 @@
+{
+  "source": "Скриншоты терминала VS Code, предоставленные пользователем",
+  "race": {
+    "participants": 4,
+    "steps": 20,
+    "repeats": 3,
+    "events": 80,
+    "median_ms": {
+      "Mutex": 0.169147,
+      "Semaphore": 0.117947,
+      "Barrier": 0.605045,
+      "SpinLock": 0.06968,
+      "SpinWait": 0.06683,
+      "Monitor": 0.062223
+    }
+  },
+  "bank": {
+    "records": 200000,
+    "workers": 4,
+    "operation": 2,
+    "from": "2026-01-01",
+    "to": "2026-12-31",
+    "amount_rub": "25032397799.04",
+    "serial_ms": 3.272394,
+    "parallel_ms": 1.174526,
+    "speedup": 2.78614
+  },
+  "banker": {
+    "request_P0": [
+      0,
+      0,
+      2
+    ],
+    "status_P0": "WAIT_UNSAFE",
+    "request_P1": [
+      1,
+      0,
+      2
+    ],
+    "status_P1": "GRANTED"
+  }
+}
