@@ -1,3 +1,4 @@
+// Задание 1. Гонка потоков и способы синхронизации.
 #include "RaceCondition.h"
 #include "Common.h"
 #include <atomic>
@@ -12,7 +13,6 @@
 using namespace std;
 
 namespace {
-// Реализации C++17: библиотечные semaphore и barrier появились в C++20.
 class Semaphore {
     mutex mutex_;
     condition_variable cv_;
@@ -97,7 +97,7 @@ class Monitor {
     }
     vector<Event> take() {
         return move(events_);
-    } // После get всех задач.
+    }
 };
 struct Run {
     double ms;
@@ -178,7 +178,7 @@ Run race(int mode, int n, int steps) {
             throw runtime_error("Нарушен порядок дорожки");
     return {elapsed, move(events)};
 }
-} // namespace
+}
 void runRaceCondition() {
     cout << "\nЗадание 1. Гонка потоков и шесть способов синхронизации\n";
     int n = readInt("Число потоков [1..32]: ", 1, 32),
